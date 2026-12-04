@@ -1,0 +1,6 @@
+Model,MAE,RMSE,sMAPE,Time (sec)
+Random Forest,3.874,5.27,16.756,1.6905
+ARIMA,4.007,5.503,17.248,0.4584
+Moving Average,4.133,5.706,17.61,0.0034
+Naive,4.584,6.508,18.473,0.0032
+Seasonal Naive,5.881,7.919,25.358,0.0006
