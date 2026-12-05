@@ -1,4 +1,8 @@
 # Time-Series Analysis and Comparative Forecasting of Household Electricity Consumption
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24856317.svg)](https://doi.org/10.5281/zenodo.24856317)
+
+## Research Paper
+Kashyap, A. (2026). *Time-Series Analysis and Comparative Forecasting of Household Electricity Consumption: A Python-Based Case Study.* Zenodo. https://doi.org/10.5281/zenodo.24856317
 
 **A Python-Based Data Science Technical Case Study**
 
